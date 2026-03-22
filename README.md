@@ -5,7 +5,6 @@ Senior Engineering Manager @ Capital One | 17 years building software at scale
 ## 🔬 What I Build
 - **Open source Python packages** — 7 packages with 1,200+ tests, focused on reliability and zero dependencies
 - **HeatMap** — Probabilistic data structure for time-decayed popularity tracking in streaming data
-- **GreenScan** — AI-powered food intelligence platform (rule-based allergen detection + LLM)
 - **Delegate** — Secure AI agent delegation with enterprise-grade permissions
 
 ## 📄 Research
@@ -19,4 +18,4 @@ Python • Swift • Go • Kotlin • Java • Kafka • PostgreSQL • Redis �
 [whenly](https://github.com/thecliffhanger/whenly) • [unbreak](https://github.com/thecliffhanger/unbreak) • [structmatch](https://github.com/thecliffhanger/structmatch) • [configly](https://github.com/thecliffhanger/configly) • [typely](https://github.com/thecliffhanger/typely) • [batchly](https://github.com/thecliffhanger/batchly) • [heatmap-sketch](https://github.com/thecliffhanger/heatmap-sketch)
 
 ## 🚀 Projects
-[GreenScan](https://github.com/thecliffhanger/greenscan) • [Delegate](https://github.com/thecliffhanger/delegate)
+[Delegate](https://github.com/thecliffhanger/delegate) — Secure AI agent delegation platform
